@@ -1,101 +1,64 @@
 <a href="https://smit-patil-portfolio-eight.vercel.app/">
-<img src="./docs/readme-assets/hero.png" width="100%" alt="Smit Patil - Developer Portfolio - open the live website. Built by Smit Patil." />
+  <img src="./docs/readme-assets/portfolio-hero.svg" width="100%" alt="Smit Patil — Engineering interfaces that feel alive. Open the live portfolio." />
 </a>
 
-<div align="center">
+<p align="center">
+  <a href="https://smit-patil-portfolio-eight.vercel.app/"><strong>Visit the live portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="#selected-projects">Selected projects</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/smitpatil2008/">LinkedIn</a>
+</p>
 
-**[OPEN LIVE WEBSITE](https://smit-patil-portfolio-eight.vercel.app/)** &nbsp; / &nbsp; **[EXPLORE THE PROJECTS](#featured-projects)** &nbsp; / &nbsp; **[MEET THE DEVELOPER](https://smit-patil-portfolio-eight.vercel.app/)**
+# Smit Patil — Developer Portfolio
 
-</div>
-
-# Smit Patil - Developer Portfolio
-
-**Digital experiences beyond the ordinary.**
-
-My personal portfolio brings together my frontend work, full-stack projects, technical interests and academic background. Built with HTML, CSS and JavaScript, it focuses on typography, motion, interaction and responsive layouts.
-
-<img src="./docs/readme-assets/features.png" width="100%" alt="Project capabilities at a glance." />
+A responsive portfolio for Smit Patil, a frontend developer and AI builder based in Vadodara, India. The site brings together selected projects, experiments, experience, education and contact details.
 
 ## The experience
 
-| Detail | What is included |
-| --- | --- |
-| **Visual identity** | Vanilla Linen, Pine Lacquer and Ruby Flare; Space Grotesk, Inter and JetBrains Mono typography |
-| **Entrance and scrolling** | Staggered loader, reveal animations, counters and a scroll progress indicator |
-| **Desktop interactions** | Custom cursor, magnetic controls, button ripples and bento-card tilt |
-| **Sound** | Synthesized interaction sounds through the Web Audio API, with a visible sound toggle |
-| **Navigation** | Section links, a mobile menu and a back-to-top control |
-| **Content** | About, skills, experience, projects, education and contact sections |
+- An interactive canvas hero with a glass lens effect and a WebGL fallback.
+- A keyboard-accessible project carousel and project detail dialogs.
+- A motion lab, responsive navigation, scroll reveals and expandable skills.
+- Optional interface sounds and support for reduced-motion preferences.
+- A contact form that opens a draft in the visitor's email app for review and sending.
 
-## Featured projects
+## Selected projects
 
-| Project | Focus | Explore |
+| Project | Focus | Links |
 | --- | --- | --- |
-| **WellNest** | Healthcare platform with seven role-based portals, Digital Health ID and consent-based records | [Live website](https://wellnest-healthcare.vercel.app/) / [Source](https://github.com/smitpatil1959-design/WellNest-HealthCare) |
-| **Vistara Studio** | Website intelligence, AI-assisted analysis and editable presentations | [Live website](https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/) / [Source](https://github.com/smitpatil1959-design/Vistara-Studio) |
-
-## Stack
-
-| Area | Implementation |
-| --- | --- |
-| Structure | HTML5 and inline SVG icons |
-| Styling | CSS custom properties, responsive layouts, transitions and keyframes |
-| Interaction | Vanilla JavaScript and browser APIs |
-| Audio | Web Audio API |
-| Typography | Google Fonts with system-font fallbacks |
-| Hosting | Vercel static hosting |
-
-No package installation or build step is required for the website.
+| **WellNest** | Healthcare platform with seven role-based portals and digital health records | [Live](https://wellnest-healthcare.vercel.app/) · [Source](https://github.com/smitpatil1959-design/WellNest-HealthCare) |
+| **Vistara Studio** | AI-assisted website analysis and presentation tools | [Live](https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/) · [Source](https://github.com/smitpatil1959-design/Vistara-Studio) |
 
 ## Run locally
+
+Clone the repository and open the project folder.
 
 ```sh
 git clone https://github.com/smitpatil1959-design/MyPortfolio.git
 cd MyPortfolio
-```
-
-Open `index.html` in your browser, or serve the folder using a local static server. For example, with Python installed:
-
-```sh
 python -m http.server 5500
 ```
 
-Then open [localhost:5500](http://localhost:5500/).
+Open [localhost:5500](http://localhost:5500/). The site uses plain HTML, CSS and JavaScript and requires no build step.
 
 ## Project structure
 
 | File | Purpose |
 | --- | --- |
-| [index.html](./index.html) | Page sections, project content, metadata, navigation and contact markup |
-| [style.css](./style.css) | Design tokens, layout, responsive styling and visual effects |
-| [script.js](./script.js) | Loader, cursor, navigation, scroll effects, sound and interaction handlers |
-| [vercel.json](./vercel.json) | Vercel project settings and clean URLs |
-| `docs/readme-assets/` | Repository-hosted artwork used by this README |
-
-## Make it your own
-
-1. Update the profile text, education, experience and project links in `index.html`.
-2. Adjust the design tokens in `style.css` to change the palette, type and spacing.
-3. Tune interaction and sound behavior in `script.js`.
-4. Replace contact links with your own destinations before publishing a fork.
-
-The contact form currently shows a client-side confirmation and resets the fields. It does not send a message to an email service or backend. Use the direct email or LinkedIn links to contact me; connect a real delivery handler before treating the form as message delivery.
+| [index.html](./index.html) | Page content, navigation and contact form |
+| [style.css](./style.css) | Responsive layout, typography and visual effects |
+| [script.js](./script.js) | Navigation, project interactions, motion and sound controls |
+| [sculpture.js](./sculpture.js) | Interactive canvas hero and glass lens rendering |
+| `assets/` | Site icon and locally hosted fonts |
+| [vercel.json](./vercel.json) | Static hosting settings |
 
 ## Deployment
 
-Import this repository into Vercel as a static site. Use the repository root as the site root; no build command or environment variables are required by the current implementation. The committed `vercel.json` enables clean URLs.
+The repository is configured for static hosting on Vercel. Use the repository root as the site root. No build command or environment variables are required.
 
 **Live portfolio:** [smit-patil-portfolio-eight.vercel.app](https://smit-patil-portfolio-eight.vercel.app/)
-
-## About the developer
-
-**Smit Patil** - Frontend Development Specialist and AI / Software Developer, based in Vadodara, India. Studying in the third year of the Diploma in Information Technology at Polytechnic, The Maharaja Sayajirao University of Baroda.
 
 ---
 
 <p align="center">
-Built by <a href="https://github.com/smitpatil1959-design"><strong>Smit Patil</strong></a><br />
-Frontend Development Specialist &amp; AI / Software Developer<br /><br />
-<a href="https://smit-patil-portfolio-eight.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
-<a href="https://www.linkedin.com/in/smitpatil2008/">LinkedIn</a>
+  Built by <a href="https://github.com/smitpatil1959-design"><strong>Smit Patil</strong></a><br />
+  Frontend Developer &amp; AI Builder
 </p>

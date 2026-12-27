@@ -1,421 +1,306 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smit Patil — Frontend Dev & AI Builder</title>
-  <meta name="description" content="Smit Patil — Frontend Development Specialist | AI & Software Developer | Building Next-Generation Digital Experiences" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b59bf6">
+  <title>Smit Patil — Frontend Developer &amp; AI Builder</title>
+  <meta name="description" content="Smit Patil is a frontend developer and AI builder based in Vadodara, India. Explore WellNest, Vistara Studio, and the tools behind them.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="sculpture.js" defer></script>
 </head>
 <body>
-
-  <!-- LOADER -->
-  <div id="loader">
-    <div class="loader-col"></div>
-    <div class="loader-col"></div>
-    <div class="loader-col"></div>
-    <div class="loader-col"></div>
-    <div class="loader-col"></div>
-    <div class="loader-counter">
-      <span id="loaderPercent">0</span>
-    </div>
-  </div>
-
-  <!-- GRAIN OVERLAY -->
-  <div class="grain"></div>
-
-  <!-- CURSOR -->
-  <div class="cur" id="cur"></div>
-  <div class="cur-follow" id="curFollow"></div>
-
-  <!-- SCROLL PROGRESS -->
-  <div class="progress-bar" id="progressBar"></div>
-
-  <!-- SOUND TOGGLE -->
-  <button class="snd-toggle" id="sndToggle" aria-label="Toggle Sound">
-    <svg class="snd-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-    <svg class="snd-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-  </button>
-
-  <!-- ━━━ HEADER ━━━ -->
-  <header class="header" id="header">
-    <div class="header-inner">
-      <a href="#hero" class="logo" data-sound="nav">S<span class="logo-accent">P</span></a>
-      <nav class="nav" id="nav">
-        <a href="#about" class="nav-a" data-sound="nav"><span class="nav-num">01</span>About</a>
-        <a href="#skills" class="nav-a" data-sound="nav"><span class="nav-num">02</span>Skills</a>
-        <a href="#work" class="nav-a" data-sound="nav"><span class="nav-num">03</span>Work</a>
-        <a href="#projects" class="nav-a" data-sound="nav"><span class="nav-num">04</span>Projects</a>
-        <a href="#education" class="nav-a" data-sound="nav"><span class="nav-num">05</span>Education</a>
-        <a href="#contact" class="nav-a nav-a--cta" data-sound="primary">Let's Talk</a>
-      </nav>
-      <button class="burger" id="burger" aria-label="Menu" data-sound="toggle">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 58 35" fill="currentColor"><path d="M31 4H15C9 4 5 7 4 12c-1 5 2 8 8 8h6c2 0 2.6.8 2.3 2.1-.3 1.3-1.3 1.9-3 1.9H3l-1.6 7H17c6.2 0 10-3.4 11.2-8.6C29.4 17.2 26 14 20.3 14h-6.5c-1.7 0-2.4-.7-2.1-1.9.3-1.1 1.2-1.6 2.9-1.6h14.9L31 4Zm2.4 0h12.3c7 0 10.7 4.2 9.3 10.5C53.8 20 49.6 23 43 23h-6l-1.9 8h-8l6.3-27Zm6.4 6.5-1.5 6h5.2c2.2 0 3.6-1.1 4-3.1.4-1.7-.6-2.9-2.7-2.9h-5Z" fill-rule="evenodd"/><circle cx="52" cy="27.5" r="4" class="logo-dot"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5H6m13 0v13"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="rotate-3d" viewBox="0 0 24 24"><path d="M20.6 9.4C19 7.9 15.8 7 12 7 6.5 7 2 9.2 2 12s4.5 5 10 5c4.3 0 8.2-1.4 9.5-3.5M20.6 5.5v4.4h-4.4"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <a href="#content" class="skip">Skip to content</a>
+  <header class="mast">
+    <div class="frame mast-inner">
+      <a class="logo" href="#hero" aria-label="Smit Patil, home"><svg class="icon" aria-hidden="true"><use href="#mark"/></svg>Smit Patil</a>
+      <button class="menu-toggle circle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
         <span></span><span></span>
       </button>
+      <nav id="main-nav" aria-label="Main">
+        <a href="#hero" class="mobile-only" aria-current="location">Home</a>
+        <a href="#projects">Work</a>
+        <a href="#lab">Lab</a>
+        <a href="#about" class="mobile-only">About</a>
+        <a href="#work">Experience</a>
+        <a href="#education" class="mobile-only">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="utilities">
+
+        <a href="#contact" class="pill talk">Say hello <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
     </div>
+    <div class="progress" aria-hidden="true"></div>
   </header>
 
-  <!-- MOBILE NAV -->
-  <div class="mob-nav" id="mobNav">
-    <div class="mob-nav-inner">
-      <a href="#about" class="mob-link" data-sound="nav">About</a>
-      <a href="#skills" class="mob-link" data-sound="nav">Skills</a>
-      <a href="#work" class="mob-link" data-sound="nav">Experience</a>
-      <a href="#projects" class="mob-link" data-sound="nav">Projects</a>
-      <a href="#education" class="mob-link" data-sound="nav">Education</a>
-      <a href="#contact" class="mob-link" data-sound="primary">Contact</a>
-    </div>
-  </div>
-
-  <!-- ━━━ HERO ━━━ -->
-  <section class="hero" id="hero">
-    <div class="hero-grid">
-      <div class="hero-left">
-        <div class="reveal-wrap"><p class="hero-tag anim" data-anim="reveal">Frontend Dev · AI Builder · Vadodara, IN</p></div>
-        <div class="reveal-wrap"><h1 class="hero-h1 anim" data-anim="reveal" data-delay="100">I build digital</h1></div>
-        <div class="reveal-wrap"><h1 class="hero-h1 hero-h1--accent anim" data-anim="reveal" data-delay="200">experiences beyond</h1></div>
-        <div class="reveal-wrap"><h1 class="hero-h1 anim" data-anim="reveal" data-delay="300">the ordinary<span class="dot">.</span></h1></div>
-        <p class="hero-desc anim" data-anim="fade" data-delay="500">
-          Frontend Development Specialist & AI Software Developer transforming ambitious ideas into premium, intelligent, and high-performance digital products.
-        </p>
-        <div class="hero-actions anim" data-anim="fade" data-delay="650">
-          <a href="#projects" class="btn-fill magnetic" data-sound="primary">
-            <span class="btn-label">Explore My Work</span>
-            <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
+  <main id="content">
+    <section id="hero" aria-labelledby="name">
+      <div class="sky">
+        <h1 id="name">Engineering interfaces that feel <em>alive.</em></h1>
+        <canvas id="lettering" aria-hidden="true"></canvas>
+        <canvas id="drop" aria-hidden="true"></canvas>
+        <div class="scene-foot">
+          <a class="profile-link" href="#about" aria-label="About me — Front-end developer and AI builder based in Vadodara, India">
+            <strong>Front-end developer <em>&amp; AI builder</em><svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+            <span>Based in Vadodara, India</span>
           </a>
-          <a href="#contact" class="btn-outline magnetic" data-sound="secondary">
-            <span class="btn-label">Let's Connect</span>
-          </a>
+          <div class="local"><span>Local time<br><time></time></span>
+            <a class="circle" href="#projects" aria-label="Scroll to selected work"><svg class="icon"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="scene-foot finale" hidden>
+          <p>I build responsive web apps and AI tools with React and TypeScript.</p>
+          <div><a href="#projects" class="pill">See the work <svg class="icon"><use href="#out"/></svg></a>
+          <a href="#contact" class="pill">Say hello</a></div>
         </div>
       </div>
-      <div class="hero-right anim" data-anim="fade" data-delay="400">
-        <div class="hero-visual">
-          <div class="hv-ring hv-ring--1"></div>
-          <div class="hv-ring hv-ring--2"></div>
-          <div class="hv-ring hv-ring--3"></div>
-          <div class="hv-code">
-            <span class="hv-line"><span class="hv-kw">const</span> <span class="hv-fn">developer</span> = {</span>
-            <span class="hv-line">&nbsp;&nbsp;name: <span class="hv-str">"Smit Patil"</span>,</span>
-            <span class="hv-line">&nbsp;&nbsp;focus: <span class="hv-str">"Frontend & AI"</span>,</span>
-            <span class="hv-line">&nbsp;&nbsp;passion: <span class="hv-bool">true</span>,</span>
-            <span class="hv-line">};</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll anim" data-anim="fade" data-delay="900">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
+    </section>
 
-  <!-- ━━━ ABOUT ━━━ -->
-  <section class="sec" id="about">
-    <div class="container">
-      <div class="sec-label anim" data-anim="fade"><span>01</span> — About Me</div>
-      <div class="about-layout">
-        <div class="about-main">
-          <h2 class="sec-heading anim" data-anim="reveal">
-            Passionate about crafting<br/>
-            <span class="accent">meaningful digital products.</span>
-          </h2>
-          <div class="about-body anim" data-anim="fade" data-delay="150">
-            <p>I'm <strong>Smit Patil</strong>, a Frontend Development Specialist and AI & Software Developer based in Vadodara, India. I specialize in crafting premium, visually captivating, highly interactive, and responsive digital experiences that combine modern design with powerful technology.</p>
-            <p>My expertise spans frontend engineering, full-stack application development, AI-powered solutions, and scalable software architecture. I enjoy transforming ambitious ideas into functional, innovative digital products.</p>
-            <p>From intelligent healthcare ecosystems and AI-powered website intelligence platforms to innovative software applications, I focus on building technology that solves real-world challenges.</p>
-          </div>
-        </div>
-        <div class="about-side anim" data-anim="fade" data-delay="250">
-          <div class="about-quote">
-            <div class="quote-line"></div>
-            <blockquote>"Don't just build websites.<br/><strong>Engineer experiences that stand out.</strong>"</blockquote>
-          </div>
-          <div class="about-stats">
-            <div class="stat">
-              <div class="stat-val"><span class="counter" data-target="2">0</span>+</div>
-              <div class="stat-name">Major Projects</div>
+    <section class="section frame" id="projects" aria-labelledby="projects-title">
+      <div class="section-intro">
+        <div class="eyebrow label" data-reveal>01 / Projects</div>
+        <h2 id="projects-title" data-reveal>Selected <b>work</b></h2>
+      </div>
+      <div class="project-carousel">
+      <div class="stack" id="project-slides" tabindex="0" aria-label="Selected projects" role="region">
+        <article class="project" id="wellnest">
+          <div class="project-inner">
+            <div class="project-art health" aria-hidden="true">
+              <div class="screen">
+                <div class="appbar"><strong><span class="cross"></span> WellNest</strong><span>Patient portal</span><i>SP</i></div>
+                <div class="dashboard">
+                  <div class="dash-title">My health</div>
+                  <div class="health-card">
+                    <span>Digital Health ID</span>
+                    <strong>WN •••• 0824</strong>
+                    <div class="pulse-line">
+                      <svg viewBox="0 0 320 64" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M0 35h52l8-7 8 7h16l6-15 7 30 7-19 5 4h30l9-31 12 56 12-42 9 17h21l6-7 9 7h24l7-9 9 9h63"/></svg>
+                    </div>
+                  </div>
+                  <strong>Recent records</strong>
+                  <div class="record"><b>+</b>Lab results<span>PDF</span></div>
+                  <div class="record"><b>+</b>Prescription<span>PDF</span></div>
+                </div>
+              </div>
+              <div class="floating-card"><span class="check">✓</span><div><strong>Access granted</strong><span>Shared with your doctor</span></div></div>
             </div>
-            <div class="stat">
-              <div class="stat-val"><span class="counter" data-target="15">0</span>+</div>
-              <div class="stat-name">Technologies</div>
-            </div>
-            <div class="stat">
-              <div class="stat-val"><span class="counter" data-target="7">0</span>+</div>
-              <div class="stat-name">Portals Built</div>
+            <div class="project-copy">
+              <div class="eyebrow">01 &nbsp; / &nbsp; Healthcare platform</div>
+              <h3>WellNest</h3>
+              <p>A digital Health ID connects seven portals. Patients can keep their medical records together and decide who gets access.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Supabase</li></ul>
+              <div class="project-links">
+                <a href="https://wellnest-healthcare.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                <button type="button" class="text-link" data-project="wellnest" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+              </div>
             </div>
           </div>
+          <template>
+            <p>Doctors, patients and pharmacists use the same records for different reasons. I built a separate view for each role and put sharing controls in the patient portal.</p>
+            <h4>Seven portals</h4>
+            <p>Patients, doctors, hospitals, laboratories, pharmacies, insurance providers and administrators each have a dedicated workspace.</p>
+            <h4>Sharing records</h4>
+            <p>A digital Health ID brings records together. Sign-in, role-based permissions and patient consent govern who can see them.</p>
+            <h4>Built with</h4>
+            <p>React, TypeScript, Node.js, Express, Supabase, PostgreSQL and Vercel.</p>
+          </template>
+        </article>
+
+        <article class="project" id="vistara">
+          <div class="project-inner">
+            <div class="project-art studio-preview" aria-hidden="true">
+              <div class="screen">
+                <div class="appbar"><strong><span class="spark">✦</span> Vistara Studio</strong><span>Website analysis</span></div>
+                <div class="report">
+                  <small>01 &nbsp; / &nbsp; OVERVIEW</small>
+                  <div class="dash-title">Website insights</div>
+                  <div class="analysis-list">
+                    <div>Content <i></i></div><div>Structure <i></i></div><div>Usability <i></i></div>
+                  </div>
+                  <div class="orb"></div>
+                </div>
+                <div class="slide-list"><span>01</span><span>02</span><span>03</span><span>04</span></div>
+              </div>
+              <div class="floating-card"><span class="spark">✦</span><strong>Presentation ready</strong></div>
+            </div>
+            <div class="project-copy">
+              <div class="eyebrow">02 &nbsp; / &nbsp; AI web analysis</div>
+              <h3>Vistara Studio</h3>
+              <p>Turn a public URL into a presentation. Vistara reviews the site’s structure, design and messaging, then checks its findings against the page.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>OpenAI API</li><li>Supabase</li></ul>
+              <div class="project-links">
+                <a href="https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                <button type="button" class="text-link" data-project="vistara" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <template>
+            <p>I built Vistara Studio to bring website research and slide creation into one workflow. A public URL is the starting point for both.</p>
+            <h4>From page to findings</h4>
+            <p>The crawler collects site content. AI reviews the structure, interface, messaging and positioning. Evidence checks and confidence scores help the reader judge each finding.</p>
+            <h4>From findings to slides</h4>
+            <p>The presentation generator organizes the analysis into a deck that can be used to walk a team through the site.</p>
+            <h4>Built with</h4>
+            <p>React, TypeScript, Vite, Supabase, PostgreSQL, OpenAI API and Vercel.</p>
+          </template>
+        </article>
+      </div>
+        <button type="button" class="circle slide-arrow previous" aria-label="Previous project" aria-controls="project-slides" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+        <button type="button" class="circle slide-arrow next" aria-label="Next project" aria-controls="project-slides">
+          <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+      </div>
+      <div class="rail">
+        <span class="track"></span>
+        <output>01 / 02</output>
+      </div>
+    </section>
+
+    <section class="section" id="lab" aria-labelledby="lab-title">
+      <div class="frame">
+        <div class="eyebrow label">Interactive experiment</div>
+        <h2 id="lab-title" data-reveal>The <b>Lab</b></h2>
+        <article class="experiment" data-reveal>
+          <canvas id="orbit" aria-label="A rotating cloud of particles"></canvas>
+          <div><div class="eyebrow">01 / Generative art</div>
+            <h3>Orbit</h3><em>Motion study</em>
+            <p>Drag across the particles to spin the globe. Adjust the wave to pull the surface apart.</p>
+            <label>Wave intensity<input type="range" min="0" max="100" value="34" id="wave"></label>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="frame">
+        <h2 class="eyebrow label" id="about-title" data-reveal>02 / About me</h2>
+        <p class="statement">I’m Smit, a developer in Vadodara. I love figuring out what someone needs to do next and making that step <em>feel obvious.</em></p>
+        <div class="about-grid">
+          <div class="about-note" data-reveal>
+            <p>On WellNest, that meant giving patients control over who sees a record. On Vistara Studio, it meant showing the evidence behind an AI recommendation.</p>
+            <p>I work across the stack, from the first screen and its interactions to the APIs and database behind it.</p>
+          </div>
+          <dl class="numbers" data-reveal>
+            <div><dt>Projects</dt><dd>02</dd></div>
+            <div><dt>Portals built</dt><dd>07</dd></div>
+            <div><dt>Technologies</dt><dd>15+</dd></div>
+          </dl>
         </div>
       </div>
-      <!-- Brand strip -->
-      <div class="brand-strip anim" data-anim="fade" data-delay="100">
-        <h3>Turning Imagination Into <span class="accent">Innovation</span>.</h3>
-        <p>I believe exceptional digital products are created at the intersection of creativity, engineering, and intelligent technology. My goal is to build experiences that don't simply function — they inspire, engage, and make a meaningful impact.</p>
+    </section>
+
+    <section class="section frame split background" id="work" aria-labelledby="work-title">
+      <div class="section-intro">
+        <div class="eyebrow label" data-reveal>03 / Experience</div>
+        <h2 id="work-title" data-reveal>Experi<b>ence</b></h2>
+        <div class="year" aria-hidden="true" data-reveal>2026</div>
       </div>
-    </div>
-  </section>
+      <div class="history">
+        <article data-reveal>
+          <div class="eyebrow">2026 — Present</div>
+          <h3>Independent Frontend &amp; Full-Stack Developer</h3>
+          <strong>Personal software projects</strong>
+          <p>I design and build responsive applications, connect APIs, set up authentication, and deploy the finished products. My recent work includes multi-role dashboards and AI-assisted web analysis.</p>
+        </article>
+        <article id="education" data-reveal>
+          <div class="eyebrow">Education &nbsp; / &nbsp; Third year, 2026</div>
+          <h3>Diploma in Information Technology</h3>
+          <strong>Polytechnic, The Maharaja Sayajirao University of Baroda</strong>
+          <p>My studies cover software engineering, web and application development, artificial intelligence, database management and computer networks.</p>
+        </article>
+      </div>
+    </section>
 
-  <!-- ━━━ SKILLS ━━━ -->
-  <section class="sec sec--alt" id="skills">
-    <div class="container">
-      <div class="sec-label anim" data-anim="fade"><span>02</span> — Skills</div>
-      <h2 class="sec-heading anim" data-anim="reveal">My tech<br/><span class="accent">toolkit.</span></h2>
+    <section id="skills" class="section frame split" aria-labelledby="skills-title">
+      <div class="section-intro">
+        <div class="eyebrow label" data-reveal>04 / Skills</div>
+        <h2 id="skills-title" data-reveal>Ski<b>lls</b></h2>
+        <p data-reveal>The tools I use and the skills I’m building.</p>
+      </div>
+      <div class="skills-list">
+        <div class="tech-line" aria-hidden="true" data-reveal><span>React</span> TypeScript<br>JavaScript <span>Figma</span></div>
+        <details data-reveal open>
+          <summary><span class="number">01</span>Frontend development<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>HTML5, CSS3, JavaScript, TypeScript, React, Tailwind CSS, Vite, Framer Motion and responsive design.</p>
+        </details>
+        <details data-reveal>
+          <summary><span class="number">02</span>Backend development<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Node.js, Express, REST APIs, authentication, role-based access and API integration.</p>
+        </details>
+        <details data-reveal>
+          <summary><span class="number">03</span>Databases &amp; cloud<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Supabase, PostgreSQL, Vercel, Cloudflare Workers, Supabase Auth and cloud storage.</p>
+        </details>
+        <details data-reveal>
+          <summary><span class="number">04</span>Programming languages<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Python, Java, C, C++, JavaScript and TypeScript.</p>
+        </details>
+        <details data-reveal>
+          <summary><span class="number">05</span>Design &amp; engineering<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>UI/UX design, AI development, full-stack architecture, Git, GitHub, application security and deployment.</p>
+        </details>
+      </div>
+    </section>
 
-      <div class="bento">
-        <!-- FRONTEND — Hero cell, dark, spans 2 cols -->
-        <div class="bento-cell bento-cell--hero bento-cell--dark anim" data-anim="fade" data-delay="0">
-          <div class="bento-glow"></div>
-          <div class="bento-head">
-            <span class="bento-num">01</span>
-            <span class="sk-badge">Learning</span>
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div class="frame">
+        <div class="eyebrow label" data-reveal>05 / Contact</div>
+        <div class="contact-body">
+          <div class="contact-info">
+            <h2 id="contact-title" data-reveal>Let's <b>build</b><br>some<b>thing</b> <em>sharp<span>.</span></em></h2>
+            <div class="email" data-reveal>
+              <a href="mailto:smitpatil1959@gmail.com">smitpatil1959@gmail.com</a>
+              <button type="button" class="copy circle" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+              <span id="copy-status" role="status"></span>
+            </div>
+            <a href="tel:+918460351503" class="phone">+91 84603 51503</a>
+            <div class="socials">
+              <a class="circle social" href="https://github.com/smitpatil1959-design" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              <a class="circle social" href="https://www.linkedin.com/in/smitpatil2008/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            </div>
           </div>
-          <h4 class="bento-title bento-title--lg">Frontend<br/>Development</h4>
-          <div class="bento-tags bento-tags--dark">
-            <span data-sound="skill">HTML5</span><span data-sound="skill">CSS3</span><span data-sound="skill">JavaScript</span>
-            <span data-sound="skill">TypeScript</span><span data-sound="skill">React.js</span><span data-sound="skill">Tailwind CSS</span>
-            <span data-sound="skill">Vite</span><span data-sound="skill">Framer Motion</span><span data-sound="skill">Responsive Design</span>
-          </div>
-        </div>
-
-        <!-- BACKEND -->
-        <div class="bento-cell anim" data-anim="fade" data-delay="80">
-          <div class="bento-glow"></div>
-          <div class="bento-head">
-            <span class="bento-num">02</span>
-            <span class="sk-badge">Learning</span>
-          </div>
-          <h4 class="bento-title">Backend<br/>Development</h4>
-          <div class="bento-tags">
-            <span data-sound="skill">Node.js</span><span data-sound="skill">Express.js</span><span data-sound="skill">REST APIs</span>
-            <span data-sound="skill">Authentication</span><span data-sound="skill">Role-Based Access</span><span data-sound="skill">API Integration</span>
-          </div>
-        </div>
-
-        <!-- DATABASE & CLOUD -->
-        <div class="bento-cell anim" data-anim="fade" data-delay="160">
-          <div class="bento-glow"></div>
-          <div class="bento-head">
-            <span class="bento-num">03</span>
-            <span class="sk-badge">Learning</span>
-          </div>
-          <h4 class="bento-title">Database<br/>&amp; Cloud</h4>
-          <div class="bento-tags">
-            <span data-sound="skill">Supabase</span><span data-sound="skill">PostgreSQL</span><span data-sound="skill">Vercel</span>
-            <span data-sound="skill">Cloudflare Workers</span><span data-sound="skill">Supabase Auth</span><span data-sound="skill">Cloud Storage</span>
-          </div>
-        </div>
-
-        <!-- PROGRAMMING LANGUAGES — wide, dark -->
-        <div class="bento-cell bento-cell--wide bento-cell--dark anim" data-anim="fade" data-delay="240">
-          <div class="bento-glow"></div>
-          <div class="bento-head">
-            <span class="bento-num">04</span>
-            <span class="sk-badge">Learning</span>
-          </div>
-          <h4 class="bento-title">Programming Languages</h4>
-          <div class="bento-tags bento-tags--dark">
-            <span data-sound="skill">Python</span><span data-sound="skill">Java</span><span data-sound="skill">C</span>
-            <span data-sound="skill">C++</span><span data-sound="skill">JavaScript</span><span data-sound="skill">TypeScript</span>
-          </div>
-        </div>
-
-        <!-- ADDITIONAL EXPERTISE -->
-        <div class="bento-cell anim" data-anim="fade" data-delay="320">
-          <div class="bento-glow"></div>
-          <div class="bento-head">
-            <span class="bento-num">05</span>
-            <span class="sk-badge">Learning</span>
-          </div>
-          <h4 class="bento-title">Additional<br/>Expertise</h4>
-          <div class="bento-tags">
-            <span data-sound="skill">AI Development</span><span data-sound="skill">Full-Stack Architecture</span><span data-sound="skill">UI/UX</span>
-            <span data-sound="skill">Git &amp; GitHub</span><span data-sound="skill">App Security</span><span data-sound="skill">Web Deployment</span>
-          </div>
+          <form id="contact-form" action="mailto:smitpatil1959@gmail.com" method="post" enctype="text/plain" data-reveal>
+            <label>Your name<input name="name" placeholder="Full name" autocomplete="name" maxlength="90" required></label>
+            <label>Email address<input name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="180" required></label>
+            <label>Project details<textarea name="message" placeholder="What would you like to build?" rows="3" maxlength="1200" required></textarea></label>
+            <button type="submit" class="pill primary">Create email <svg class="icon" aria-hidden="true"><use href="#out"/></svg></button>
+            <p role="status">Opens a draft in your email app for you to review and send.</p>
+          </form>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ━━━ EXPERIENCE ━━━ -->
-  <section class="sec" id="work">
-    <div class="container">
-      <div class="sec-label anim" data-anim="fade"><span>03</span> — Experience</div>
-      <h2 class="sec-heading anim" data-anim="reveal">What I've been<br/><span class="accent">building.</span></h2>
-
-      <div class="exp-card anim" data-anim="fade" data-delay="100">
-        <div class="exp-left">
-          <span class="exp-date">2026 — Present</span>
-        </div>
-        <div class="exp-right">
-          <h3 class="exp-role">Independent Frontend & Full-Stack Developer</h3>
-          <p class="exp-company">Personal Software Projects</p>
-          <ul class="exp-list">
-            <li>Designing and developing premium, responsive, animation-rich web applications.</li>
-            <li>Building complete full-stack platforms integrating modern frontend frameworks, APIs, authentication, and databases.</li>
-            <li>Developing AI-powered applications and intelligent software solutions.</li>
-            <li>Creating multi-role dashboards, business portals, and scalable digital ecosystems.</li>
-            <li>Working with modern deployment platforms, cloud infrastructure, and backend services.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ━━━ PROJECTS ━━━ -->
-  <section class="sec sec--alt" id="projects">
-    <div class="container">
-      <div class="sec-label anim" data-anim="fade"><span>04</span> — Projects</div>
-      <h2 class="sec-heading anim" data-anim="reveal">Selected<br/><span class="accent">work.</span></h2>
-
-      <!-- WellNest -->
-      <article class="proj anim" data-anim="fade" data-delay="100" data-sound="project">
-        <div class="proj-header">
-          <span class="proj-idx">01</span>
-          <span class="proj-cat">Healthcare Technology · Full-Stack Application</span>
-        </div>
-        <h3 class="proj-name">WellNest</h3>
-        <p class="proj-desc">
-          A comprehensive digital healthcare ecosystem designed to centralize patient medical information and simplify healthcare interactions. It connects patients, doctors, hospitals, laboratories, pharmacies, insurance providers, and administrators through seven dedicated portals with a unique digital Health ID for streamlined record management and consent-based access.
-        </p>
-        <div class="proj-chips">
-          <span>Seven Dedicated Portals</span><span>Digital Health ID</span><span>Role-Based Access</span>
-          <span>Consent-Based Sharing</span><span>Secure Auth</span><span>Centralized Records</span>
-        </div>
-        <div class="proj-stack">
-          <span>React</span><span>TypeScript</span><span>Node.js</span><span>Express</span>
-          <span>Supabase</span><span>PostgreSQL</span><span>Vercel</span>
-        </div>
-        <a href="https://wellnest-healthcare.vercel.app/" target="_blank" rel="noopener" class="proj-link magnetic" data-sound="primary">
-          <span>View Live</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-        </a>
-      </article>
-
-      <!-- Vistara Studio -->
-      <article class="proj anim" data-anim="fade" data-delay="100" data-sound="project">
-        <div class="proj-header">
-          <span class="proj-idx">02</span>
-          <span class="proj-cat">AI-Powered Intelligence · Web Analysis · Presentation</span>
-        </div>
-        <h3 class="proj-name">Vistara Studio</h3>
-        <p class="proj-tagline">Analyze Smarter. Understand Deeper. Present Better.</p>
-        <p class="proj-desc">
-          An AI-powered website intelligence and analysis platform that transforms how users explore, understand, and evaluate websites. By providing a public URL, users initiate intelligent analysis of content, structure, design, UX, messaging, and digital positioning. Combines automated crawling, AI-assisted analysis, evidence validation, and professional presentation generation into one integrated experience.
-        </p>
-        <div class="proj-chips">
-          <span>AI-Powered Analysis</span><span>Website Crawling</span><span>UI/UX Evaluation</span>
-          <span>Evidence Validation</span><span>Presentation Gen</span><span>Confidence Scoring</span>
-        </div>
-        <div class="proj-stack">
-          <span>React.js</span><span>TypeScript</span><span>Vite</span><span>Supabase</span>
-          <span>PostgreSQL</span><span>OpenAI API</span><span>Vercel</span>
-        </div>
-        <a href="https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/" target="_blank" rel="noopener" class="proj-link magnetic" data-sound="primary">
-          <span>View Live</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-        </a>
-      </article>
-    </div>
-  </section>
-
-  <!-- ━━━ EDUCATION ━━━ -->
-  <section class="sec" id="education">
-    <div class="container">
-      <div class="sec-label anim" data-anim="fade"><span>05</span> — Education</div>
-      <h2 class="sec-heading anim" data-anim="reveal">Academic<br/><span class="accent">background.</span></h2>
-
-      <div class="edu anim" data-anim="fade" data-delay="100">
-        <div class="edu-top">
-          <div>
-            <h3 class="edu-degree">Diploma in Information Technology</h3>
-            <p class="edu-school">Polytechnic, The Maharaja Sayajirao University of Baroda</p>
-          </div>
-          <span class="edu-yr">3rd Year · 2026</span>
-        </div>
-        <p class="edu-focus"><strong>Focus areas:</strong> Software Engineering, Web Development, Artificial Intelligence, Database Management, Computer Networks, and Application Development.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ━━━ CONTACT ━━━ -->
-  <section class="sec sec--dark" id="contact">
-    <div class="container">
-      <div class="contact-top">
-        <div class="sec-label sec-label--light anim" data-anim="fade"><span>06</span> — Contact</div>
-        <h2 class="sec-heading sec-heading--light anim" data-anim="reveal">Let's work<br/><span class="accent">together.</span></h2>
-        <p class="contact-sub anim" data-anim="fade" data-delay="100">Have a project in mind? I'd love to hear from you.</p>
-      </div>
-      <div class="contact-layout">
-        <div class="contact-info anim" data-anim="fade" data-delay="150">
-          <a href="mailto:smitpatil1959@gmail.com" class="contact-row" data-sound="social">
-            <span class="contact-label">Email</span>
-            <span class="contact-val">smitpatil1959@gmail.com</span>
-          </a>
-          <a href="tel:+918460351503" class="contact-row" data-sound="social">
-            <span class="contact-label">Phone</span>
-            <span class="contact-val">+91 8460351503</span>
-          </a>
-          <div class="contact-row">
-            <span class="contact-label">Location</span>
-            <span class="contact-val">Vadodara, Gujarat, India</span>
-          </div>
-          <div class="contact-socials">
-            <a href="https://github.com/smitpatil1959-design" target="_blank" rel="noopener" class="soc magnetic" data-sound="social" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-            <a href="https://www.linkedin.com/in/smitpatil2008/" target="_blank" rel="noopener" class="soc magnetic" data-sound="social" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            </a>
-          </div>
-        </div>
-        <form class="contact-form anim" data-anim="fade" data-delay="250" id="contactForm">
-          <div class="field">
-            <input type="text" id="fname" required placeholder=" " data-sound="card" />
-            <label for="fname">Name</label>
-          </div>
-          <div class="field">
-            <input type="email" id="femail" required placeholder=" " data-sound="card" />
-            <label for="femail">Email</label>
-          </div>
-          <div class="field">
-            <textarea id="fmsg" rows="4" required placeholder=" " data-sound="card"></textarea>
-            <label for="fmsg">Message</label>
-          </div>
-          <button type="submit" class="btn-fill btn-fill--light magnetic" data-sound="success">
-            <span class="btn-label">Send Message</span>
-            <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
-          </button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ━━━ FOOTER ━━━ -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <span class="footer-logo">SP<span class="logo-accent">.</span></span>
-        <p>Building Digital Experiences Beyond the Ordinary.</p>
-      </div>
-      <div class="footer-right">
-        <a href="#about" data-sound="nav">About</a>
-        <a href="#skills" data-sound="nav">Skills</a>
-        <a href="#projects" data-sound="nav">Projects</a>
-        <a href="#contact" data-sound="nav">Contact</a>
-      </div>
-    </div>
-    <div class="footer-bottom container">
-      <p>© 2026 Smit Patil — Crafted with passion & precision.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="signature" aria-hidden="true"><b>SM</b>IT PATIL</div>
+    <div class="frame footer-inner">
+        <button class="sound" type="button" aria-label="Interface sounds" aria-pressed="false" title="Turn on interface sounds" hidden>
+          <span></span><span></span><span></span><span></span><span></span>
+        </button>
+      <span>© 2026 Smit Patil</span>
+      <span class="place">Vadodara, Gujarat, India <time id="local-time"></time></span>
+      <a href="#hero">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </footer>
-
-  <!-- BACK TO TOP -->
-  <button class="btt" id="btt" data-sound="secondary" aria-label="Back to top">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
-  </button>
-
-  <script src="script.js"></script>
+  <dialog aria-labelledby="detail-title">
+    <form method="dialog"><button class="circle close" aria-label="Close project details"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+    <div class="eyebrow label">Project details</div>
+    <h2 id="detail-title"></h2>
+    <div class="detail-body"></div>
+  </dialog>
 </body>
 </html>
