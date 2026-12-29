@@ -1,5 +1,5 @@
 <a href="https://smit-patil-portfolio-eight.vercel.app/">
-  <img src="./docs/readme-assets/portfolio-hero.svg" width="100%" alt="Smit Patil — Engineering interfaces that feel alive. Open the live portfolio." />
+  <img src="./docs/readme-assets/portfolio-hero.svg" width="100%" alt="Smit Patil — Turning code into motion. Open the live portfolio." />
 </a>
 
 <p align="center">
@@ -26,6 +26,7 @@ A responsive portfolio for Smit Patil, a frontend developer and AI builder based
 | --- | --- | --- |
 | **WellNest** | Healthcare platform with seven role-based portals and digital health records | [Live](https://wellnest-healthcare.vercel.app/) · [Source](https://github.com/smitpatil1959-design/WellNest-HealthCare) |
 | **Vistara Studio** | AI-assisted website analysis and presentation tools | [Live](https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/) · [Source](https://github.com/smitpatil1959-design/Vistara-Studio) |
+| **AYAN** | EV trip planning, compatible charger discovery and cost comparison in India | [Live](https://ayan-khaki.vercel.app/) · [Source](https://github.com/smitpatil1959-design/AYAN) |
 
 ## Run locally
 

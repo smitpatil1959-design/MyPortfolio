@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#b59bf6">
+  <meta name="theme-color" content="#62cbbf">
   <title>Smit Patil — Frontend Developer &amp; AI Builder</title>
-  <meta name="description" content="Smit Patil is a frontend developer and AI builder based in Vadodara, India. Explore WellNest, Vistara Studio, and the tools behind them.">
+  <meta name="description" content="Smit Patil is a frontend developer and AI builder based in Vadodara, India. Explore WellNest, Vistara Studio and AYAN, an EV trip planner for India.">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -33,10 +33,10 @@
         <a href="#hero" class="mobile-only" aria-current="location">Home</a>
         <a href="#projects">Work</a>
         <a href="#lab">Lab</a>
-        <a href="#about" class="mobile-only">About</a>
         <a href="#work">Experience</a>
         <a href="#education" class="mobile-only">Education</a>
         <a href="#skills">Skills</a>
+        <a href="#about" class="mobile-only">About</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="utilities">
@@ -50,7 +50,7 @@
   <main id="content">
     <section id="hero" aria-labelledby="name">
       <div class="sky">
-        <h1 id="name">Engineering interfaces that feel <em>alive.</em></h1>
+        <h1 id="name"><span class="sr-only">Smit Patil. </span>Turning code into <em>motion.</em></h1>
         <canvas id="lettering" aria-hidden="true"></canvas>
         <canvas id="drop" aria-hidden="true"></canvas>
         <div class="scene-foot">
@@ -63,22 +63,77 @@
           </div>
         </div>
         <div class="scene-foot finale" hidden>
-          <p>I build responsive web apps and AI tools with React and TypeScript.</p>
+          <p>I build web apps for sharing health records, reviewing websites with AI and planning EV trips.</p>
           <div><a href="#projects" class="pill">See the work <svg class="icon"><use href="#out"/></svg></a>
           <a href="#contact" class="pill">Say hello</a></div>
         </div>
       </div>
     </section>
 
-    <section class="section frame" id="projects" aria-labelledby="projects-title">
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="work-pin">
       <div class="section-intro">
-        <div class="eyebrow label" data-reveal>01 / Projects</div>
-        <h2 id="projects-title" data-reveal>Selected <b>work</b></h2>
+        <div class="chapter">3 selected projects</div>
+        <h2 id="projects-title" aria-label="Selected work">
+          <svg viewBox="0 0 415 227" aria-hidden="true" data-wave>
+            <text y="101" textLength="408" lengthAdjust="spacingAndGlyphs">SELECTED</text>
+            <text y="214" textLength="249" lengthAdjust="spacingAndGlyphs">WORK</text>
+          </svg>
+        </h2>
+        <p>Three products I built from interface to database, spanning healthcare, AI website reviews and electric mobility.</p>
+        <span class="scroll-hint"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg> Keep scrolling to explore</span>
       </div>
       <div class="project-carousel">
       <div class="stack" id="project-slides" tabindex="0" aria-label="Selected projects" role="region">
         <article class="project" id="wellnest">
           <div class="project-inner">
+            <div class="project-art drawing" aria-hidden="true">
+              <svg class="blueprint" viewBox="0 0 600 500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+                <defs>
+                  <g id="record-layer">
+                    <rect width="320" height="210" rx="15" transform="translate(7 7)" fill="#a2dece"/>
+                    <rect width="320" height="210" rx="15" fill="#e9fffa"/>
+                  </g>
+                </defs>
+                <g transform="matrix(1 .53 -1 .53 246 176)">
+                  <use href="#record-layer"/>
+                  <path d="M34 185H254M34 163H274M34 141H208M34 119H246"/>
+                </g>
+                <path stroke-dasharray="3 5" opacity=".65" d="M246 177V42M45 289V154M348 456V321M557 350V215"/>
+                <g class="float-mid">
+                  <g transform="matrix(1 .53 -1 .53 246 124)">
+                    <use href="#record-layer"/>
+                    <rect x="24" y="25" width="270" height="152" rx="10"/>
+                    <path d="M46 146H228M46 123H270M46 100H210M46 77H270"/>
+                  </g>
+                </g>
+                <g class="float-top">
+                  <g transform="matrix(1 .53 -1 .53 246 60)">
+                    <use href="#record-layer"/>
+                    <rect x="20" y="20" width="280" height="170" rx="10"/>
+                    <circle cx="77" cy="79" r="37" fill="#c2f2e8"/>
+                    <path d="M69 55H85V71H101V87H85V103H69V87H53V71H69Z" fill="#f3fffa"/>
+                    <path d="M143 54H273M143 67H216M143 93H260M143 106H236"/>
+                    <path class="wave-trace" d="M46 151H105L116 139L127 164L144 115L158 175L172 147L181 151H210L218 139L227 151H274" stroke-width="3"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <div class="eyebrow">01 &nbsp; / &nbsp; Healthcare platform
+                <a class="project-source" href="https://github.com/smitpatil1959-design/WellNest-HealthCare" target="_blank" rel="noopener" aria-label="WellNest source on GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+              </div>
+              <h3>WellNest</h3>
+              <strong>Digital health records</strong>
+              <p>One Health ID connects seven portals. Patients choose which records to share and who can see them.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Supabase</li></ul>
+              <div class="project-links">
+                <a href="https://wellnest-healthcare.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                <button type="button" class="text-link" data-project="wellnest" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <template>
             <div class="project-art health" aria-hidden="true">
               <div class="screen">
                 <div class="appbar"><strong><span class="cross"></span> WellNest</strong><span>Patient portal</span><i>SP</i></div>
@@ -98,30 +153,67 @@
               </div>
               <div class="floating-card"><span class="check">✓</span><div><strong>Access granted</strong><span>Shared with your doctor</span></div></div>
             </div>
-            <div class="project-copy">
-              <div class="eyebrow">01 &nbsp; / &nbsp; Healthcare platform</div>
-              <h3>WellNest</h3>
-              <p>A digital Health ID connects seven portals. Patients can keep their medical records together and decide who gets access.</p>
-              <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Supabase</li></ul>
-              <div class="project-links">
-                <a href="https://wellnest-healthcare.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-                <button type="button" class="text-link" data-project="wellnest" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
-              </div>
-            </div>
-          </div>
-          <template>
             <p>Doctors, patients and pharmacists use the same records for different reasons. I built a separate view for each role and put sharing controls in the patient portal.</p>
             <h4>Seven portals</h4>
             <p>Patients, doctors, hospitals, laboratories, pharmacies, insurance providers and administrators each have a dedicated workspace.</p>
             <h4>Sharing records</h4>
             <p>A digital Health ID brings records together. Sign-in, role-based permissions and patient consent govern who can see them.</p>
             <h4>Built with</h4>
-            <p>React, TypeScript, Node.js, Express, Supabase, PostgreSQL and Vercel.</p>
+            <p>React, TypeScript, Node.js, Express, Supabase, PostgreSQL and Vercel. <a href="https://github.com/smitpatil1959-design/WellNest-HealthCare" target="_blank" rel="noopener"><u>Explore the code on GitHub</u></a></p>
           </template>
         </article>
 
         <article class="project" id="vistara">
           <div class="project-inner">
+            <div class="project-art drawing" aria-hidden="true">
+              <svg class="blueprint" viewBox="0 0 600 500" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+                <defs>
+                  <g id="slide-layer">
+                    <rect width="354" height="222" rx="14" x="7" y="-6" fill="#15515b"/>
+                    <rect width="354" height="222" rx="14" fill="#10393f"/>
+                    <path d="M1 32H353"/>
+                    <circle cx="17" cy="16" r="4"/><circle cx="32" cy="16" r="4"/><circle cx="47" cy="16" r="4"/>
+                  </g>
+                </defs>
+                <g transform="matrix(.96 .41 0 1 193 34)">
+                  <use href="#slide-layer"/>
+                  <path d="M30 60H220M30 78H325M30 96H240M30 114H325M30 132H251M30 150H312"/>
+                </g>
+                <path stroke-dasharray="3 5" opacity=".7" d="M64 126L214 30M404 271L568 164M404 460L568 362"/>
+                <g class="float-mid">
+                  <g transform="matrix(.96 .41 0 1 128 74)">
+                    <use href="#slide-layer"/>
+                    <path d="M31 62H311M31 80H155M31 98H311M31 116H256"/>
+                    <circle cx="282" cy="143" r="44"/>
+                  </g>
+                </g>
+                <g class="float-top">
+                  <g transform="matrix(.96 .41 0 1 58 115)">
+                    <use href="#slide-layer"/>
+                    <path d="M26 62H130M26 76H101M26 154H120M26 170H110M26 186H128"/>
+                    <rect x="159" y="58" width="171" height="133" rx="8" fill="#17464d"/>
+                    <path d="M192 171V141H209V171ZM222 171V127H239V171ZM252 171V133H269V171ZM282 171V103H299V171Z" fill="#2e756f"/>
+                    <path class="wave-trace" stroke-width="3" d="M181 123L227 100L261 112L307 79M293 79H307V93"/>
+                    <path fill="#a7f8e3" d="M51 90Q51 115 77 115Q51 115 51 140Q51 115 25 115Q51 115 51 90Z"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <div class="eyebrow">02 &nbsp; / &nbsp; AI web analysis
+                <a class="project-source" href="https://github.com/smitpatil1959-design/Vistara-Studio" target="_blank" rel="noopener" aria-label="Vistara Studio source on GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+              </div>
+              <h3>Vistara Studio</h3>
+              <strong>AI website reviews</strong>
+              <p>Turn a URL into a slide deck with design and content recommendations, each backed by evidence from the page.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>OpenAI API</li><li>Supabase</li></ul>
+              <div class="project-links">
+                <a href="https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                <button type="button" class="text-link" data-project="vistara" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <template>
             <div class="project-art studio-preview" aria-hidden="true">
               <div class="screen">
                 <div class="appbar"><strong><span class="spark">✦</span> Vistara Studio</strong><span>Website analysis</span></div>
@@ -137,25 +229,65 @@
               </div>
               <div class="floating-card"><span class="spark">✦</span><strong>Presentation ready</strong></div>
             </div>
-            <div class="project-copy">
-              <div class="eyebrow">02 &nbsp; / &nbsp; AI web analysis</div>
-              <h3>Vistara Studio</h3>
-              <p>Turn a public URL into a presentation. Vistara reviews the site’s structure, design and messaging, then checks its findings against the page.</p>
-              <ul class="tags"><li>React</li><li>TypeScript</li><li>OpenAI API</li><li>Supabase</li></ul>
-              <div class="project-links">
-                <a href="https://vistara-studio-smitpatil1959-1013s-projects.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-                <button type="button" class="text-link" data-project="vistara" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
-              </div>
-            </div>
-          </div>
-          <template>
             <p>I built Vistara Studio to bring website research and slide creation into one workflow. A public URL is the starting point for both.</p>
             <h4>From page to findings</h4>
             <p>The crawler collects site content. AI reviews the structure, interface, messaging and positioning. Evidence checks and confidence scores help the reader judge each finding.</p>
             <h4>From findings to slides</h4>
             <p>The presentation generator organizes the analysis into a deck that can be used to walk a team through the site.</p>
             <h4>Built with</h4>
-            <p>React, TypeScript, Vite, Supabase, PostgreSQL, OpenAI API and Vercel.</p>
+            <p>React, TypeScript, Vite, Supabase, PostgreSQL, OpenAI API and Vercel. <a href="https://github.com/smitpatil1959-design/Vistara-Studio" target="_blank" rel="noopener"><u>Explore the code on GitHub</u></a></p>
+          </template>
+        </article>
+        <article class="project" id="ayan">
+          <div class="project-inner">
+            <div class="project-art drawing" aria-hidden="true">
+              <svg class="blueprint" viewBox="0 0 600 500" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+                <path stroke-dasharray="5 6" d="M40 300 300 170 560 300 300 430Z M40 300v-40 M560 300v-40 M300 430v-40"/>
+                <path fill="#bfe7dc" d="M40 260 300 390 560 260v12L300 402 40 272Z"/>
+                <path d="M300 390v12"/>
+                <g class="float-mid">
+                  <path fill="#effff9" d="M40 260 300 130 560 260 300 390Z"/>
+                  <g opacity=".45">
+                    <path d="M105 228 365 358 M170 195 430 325 M235 163 495 293 M105 293 365 163 M170 325 430 195 M235 358 495 228"/>
+                    <path stroke-width="9" d="M160 200q60 48 148 87t110 44"/>
+                  </g>
+                  <path class="wave-trace" stroke="#006859" stroke-width="6" stroke-linecap="round" pathLength="450" d="M170 292 238 326 300 295 238 264 319 224 382 255 435 228"/>
+                  <g stroke-width="4" fill="#fff">
+                    <ellipse cx="170" cy="292" rx="13" ry="7"/>
+                    <ellipse cx="435" cy="228" rx="13" ry="7"/>
+                  </g>
+                  <ellipse cx="319" cy="224" rx="32" ry="15" fill="#79e5c1" fill-opacity=".6"/>
+                </g>
+                <g class="float-top">
+                  <path fill="#98e8cf" d="M319 213Q241 146 241 100a72 72 0 0 1 144 0q0 48-66 113Z"/>
+                  <path fill="#0c4743" d="M319 213Q253 141 253 100a66 66 0 0 1 132 0q0 41-66 113Z"/>
+                  <circle cx="319" cy="102" r="50" stroke="#8be5ca"/>
+                  <path fill="#a2ffe1" stroke="none" d="M332 61 289 110h26l-10 34 44-51h-27Z"/>
+                </g>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <div class="eyebrow">03 &nbsp; / &nbsp; Electric mobility
+                <a class="project-source" href="https://github.com/smitpatil1959-design/AYAN" target="_blank" rel="noopener" aria-label="AYAN source on GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+              </div>
+              <h3>AYAN</h3>
+              <strong>EV trip planner for India</strong>
+              <p>Find chargers that fit your EV, compare charging costs and plan where to stop before you hit the road.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>MapLibre GL</li><li>Supabase</li></ul>
+              <div class="project-links">
+                <a href="https://ayan-khaki.vercel.app/" class="pill dark" target="_blank" rel="noopener">View live <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                <button type="button" class="text-link" data-project="ayan" aria-haspopup="dialog" hidden>Project details <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <template>
+            <p>Can I reach the next charger, and what happens if it&rsquo;s busy? I built AYAN around those two questions.</p>
+            <h4>Planning the drive</h4>
+            <p>Drivers can check their route, battery estimates and charging costs on one map. They can also review backup stops and save the trip for later.</p>
+            <h4>Making uncertainty visible</h4>
+            <p>A pin on a map tells you where a charger is. It takes live data to know if it&rsquo;s free. I label availability as unknown for directory-only stations and keep them out of automatic route suggestions.</p>
+            <h4>Built with</h4>
+            <p>React, TypeScript, MapLibre GL, Supabase and Vite. <a href="https://github.com/smitpatil1959-design/AYAN" target="_blank" rel="noopener"><u>Explore the code on GitHub</u></a></p>
           </template>
         </article>
       </div>
@@ -167,134 +299,238 @@
         </button>
       </div>
       <div class="rail">
+        <span>Selected work</span>
         <span class="track"></span>
-        <output>01 / 02</output>
+        <output>01 / 03</output>
+      </div>
       </div>
     </section>
 
     <section class="section" id="lab" aria-labelledby="lab-title">
       <div class="frame">
-        <div class="eyebrow label">Interactive experiment</div>
-        <h2 id="lab-title" data-reveal>The <b>Lab</b></h2>
-        <article class="experiment" data-reveal>
+        <div class="chapter">Personal experiments</div>
+        <h2 id="lab-title" aria-label="The Lab">
+          <svg viewBox="0 0 330 114" aria-hidden="true" data-wave>
+            <text y="103" textLength="323" lengthAdjust="spacingAndGlyphs">THE LAB</text>
+          </svg>
+        </h2>
+        <div class="experiments">
+        <article class="experiment">
           <canvas id="orbit" aria-label="A rotating cloud of particles"></canvas>
-          <div><div class="eyebrow">01 / Generative art</div>
+          <div><div class="experiment-index">01 <span>Generative art</span></div>
             <h3>Orbit</h3><em>Motion study</em>
             <p>Drag across the particles to spin the globe. Adjust the wave to pull the surface apart.</p>
             <label>Wave intensity<input type="range" min="0" max="100" value="34" id="wave"></label>
           </div>
         </article>
-      </div>
-    </section>
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="frame">
-        <h2 class="eyebrow label" id="about-title" data-reveal>02 / About me</h2>
-        <p class="statement">I’m Smit, a developer in Vadodara. I love figuring out what someone needs to do next and making that step <em>feel obvious.</em></p>
-        <div class="about-grid">
-          <div class="about-note" data-reveal>
-            <p>On WellNest, that meant giving patients control over who sees a record. On Vistara Studio, it meant showing the evidence behind an AI recommendation.</p>
-            <p>I work across the stack, from the first screen and its interactions to the APIs and database behind it.</p>
+        <article class="experiment">
+          <canvas id="tide" width="1000" height="780" aria-label="Wave interference"></canvas>
+          <div><div class="experiment-index">02 <span>Generative art</span></div>
+            <h3>Tide</h3><em>Wave interference</em>
+            <p>Move across the water to bend the lines. Change the frequency to bring the crests closer together.</p>
+            <label>Frequency<input type="range" min="0" max="100" value="44"></label>
           </div>
-          <dl class="numbers" data-reveal>
-            <div><dt>Projects</dt><dd>02</dd></div>
-            <div><dt>Portals built</dt><dd>07</dd></div>
-            <div><dt>Technologies</dt><dd>15+</dd></div>
-          </dl>
+        </article>
+        <article class="experiment">
+          <canvas id="signal" width="1000" height="780" aria-label="Kinetic typography"></canvas>
+          <div><div class="experiment-index">03 <span>Generative art</span></div>
+            <h3>Signal</h3><em>Kinetic typography</em>
+            <p>Move over my initials to scatter the dots. Adjust the radius to change how far they move.</p>
+            <label>Radius<input type="range" min="0" max="100" value="55"></label>
+          </div>
+        </article>
+        <article class="experiment">
+          <canvas id="echo" width="1000" height="780" aria-label="Light trails"></canvas>
+          <div><div class="experiment-index">04 <span>Generative art</span></div>
+            <h3>Echo</h3><em>Light trails</em>
+            <p>Drag the center of the spiral around the canvas. Change the number of petals to redraw its path.</p>
+            <label>Petals<input type="range" min="2" max="12" value="6"></label>
+          </div>
+        </article>
         </div>
       </div>
     </section>
 
-    <section class="section frame split background" id="work" aria-labelledby="work-title">
-      <div class="section-intro">
-        <div class="eyebrow label" data-reveal>03 / Experience</div>
-        <h2 id="work-title" data-reveal>Experi<b>ence</b></h2>
-        <div class="year" aria-hidden="true" data-reveal>2026</div>
+    <section id="work" aria-labelledby="work-title">
+      <div class="timeline-title">
+        <div class="chapter">Independent work &amp; education</div>
+        <h2 id="work-title" aria-label="Experience">
+          <svg aria-hidden="true" viewBox="0 0 470 110" data-wave>
+            <text y="95" textLength="470" lengthAdjust="spacingAndGlyphs">EXPERIENCE</text>
+          </svg>
+        </h2>
+        <div class="date-roll" aria-hidden="true">2026</div>
+        <div class="timeline-caption">Building WellNest</div>
       </div>
-      <div class="history">
-        <article data-reveal>
-          <div class="eyebrow">2026 — Present</div>
-          <h3>Independent Frontend &amp; Full-Stack Developer</h3>
-          <strong>Personal software projects</strong>
-          <p>I design and build responsive applications, connect APIs, set up authentication, and deploy the finished products. My recent work includes multi-role dashboards and AI-assisted web analysis.</p>
+      <div class="journey">
+        <article data-caption="Building WellNest">
+          <h3>WellNest</h3><span>2026</span>
+          <strong>Independent full-stack developer</strong>
+          <p>I built seven connected portals around one digital health ID. Patients choose who can see their records, and each role gets a dashboard for its own tasks.</p>
         </article>
-        <article id="education" data-reveal>
-          <div class="eyebrow">Education &nbsp; / &nbsp; Third year, 2026</div>
-          <h3>Diploma in Information Technology</h3>
-          <strong>Polytechnic, The Maharaja Sayajirao University of Baroda</strong>
-          <p>My studies cover software engineering, web and application development, artificial intelligence, database management and computer networks.</p>
+        <article data-caption="Developing Vistara Studio">
+          <h3>Vistara Studio</h3><span>2026</span>
+          <strong>Frontend developer &amp; AI builder</strong>
+          <p>I built a workflow that turns a public URL into a presentation. Each recommendation links back to evidence from the page so users can review it before sharing the slides.</p>
+        </article>
+        <article data-caption="Building AYAN">
+          <h3>AYAN</h3><span>2026</span>
+          <strong>Frontend developer</strong>
+          <p>I built an interactive charging map for EV drivers in India. On desktop, the trip planner floats beside the route. On mobile, it folds away so drivers can see the road ahead.</p>
+        </article>
+        <article id="education" data-caption="Studying information technology">
+          <h3>MSU Baroda</h3><span>Third year, 2026</span>
+          <strong>Diploma in Information Technology</strong>
+          <p>At the Polytechnic of The Maharaja Sayajirao University of Baroda, I study software engineering, web development, artificial intelligence, databases and computer networks.</p>
         </article>
       </div>
     </section>
 
-    <section id="skills" class="section frame split" aria-labelledby="skills-title">
-      <div class="section-intro">
-        <div class="eyebrow label" data-reveal>04 / Skills</div>
-        <h2 id="skills-title" data-reveal>Ski<b>lls</b></h2>
-        <p data-reveal>The tools I use and the skills I’m building.</p>
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="tools-title">
+        <div><div class="chapter">Skills and tools</div>
+          <h2 id="skills-title" aria-label="Skills">
+            <svg aria-hidden="true" viewBox="0 0 254 110" data-wave>
+              <text y="95" textLength="254" lengthAdjust="spacingAndGlyphs">SKILLS</text>
+            </svg>
+          </h2>
+        </div>
+        <p>I use these tools to build interfaces, connect APIs, and deploy apps.</p>
       </div>
-      <div class="skills-list">
-        <div class="tech-line" aria-hidden="true" data-reveal><span>React</span> TypeScript<br>JavaScript <span>Figma</span></div>
-        <details data-reveal open>
-          <summary><span class="number">01</span>Frontend development<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>HTML5, CSS3, JavaScript, TypeScript, React, Tailwind CSS, Vite, Framer Motion and responsive design.</p>
-        </details>
-        <details data-reveal>
-          <summary><span class="number">02</span>Backend development<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Node.js, Express, REST APIs, authentication, role-based access and API integration.</p>
-        </details>
-        <details data-reveal>
-          <summary><span class="number">03</span>Databases &amp; cloud<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Supabase, PostgreSQL, Vercel, Cloudflare Workers, Supabase Auth and cloud storage.</p>
-        </details>
-        <details data-reveal>
-          <summary><span class="number">04</span>Programming languages<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>Python, Java, C, C++, JavaScript and TypeScript.</p>
-        </details>
-        <details data-reveal>
-          <summary><span class="number">05</span>Design &amp; engineering<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-          <p>UI/UX design, AI development, full-stack architecture, Git, GitHub, application security and deployment.</p>
-        </details>
+      <div class="bands" aria-hidden="true">
+        <div class="band"><div><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Tailwind CSS</span></div></div>
+        <div class="band"><div><span>Supabase</span><span>Node.js</span><span>Vite</span><span>PostgreSQL</span></div></div>
+      </div>
+      <div class="toolkit">
+          <details name="toolkit" open>
+            <summary><b>Frontend</b><span>8 tools</span></summary>
+            <div class="tool-card">
+              <div>Frontend<span>01 / 07</span></div>
+              <p>I build responsive interfaces with reusable React components and typed data, from navigation to multi-role dashboards.</p>
+              <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Tailwind CSS</li><li>Vite</li><li>Framer Motion</li></ul>
+            </div>
+          </details>
+          <details name="toolkit">
+            <summary><b>UI/UX</b><span>3 tools</span></summary>
+            <div class="tool-card">
+              <div>UI/UX<span>02 / 07</span></div>
+              <p>I map how people move through a product, then turn those flows into layouts that work on small and large screens.</p>
+              <ul><li>Wireframes</li><li>Responsive design</li><li>Interaction design</li></ul>
+            </div>
+          </details>
+          <details name="toolkit">
+            <summary><b>Backend</b><span>5 tools</span></summary>
+            <div class="tool-card">
+              <div>Backend<span>03 / 07</span></div>
+              <p>I connect the interface to server routes and check which records each signed-in user can access.</p>
+              <ul><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Authentication</li><li>Role-based access</li></ul>
+            </div>
+          </details>
+          <details name="toolkit">
+            <summary><b>AI</b><span>3 tools</span></summary>
+            <div class="tool-card">
+              <div>AI<span>04 / 07</span></div>
+              <p>In Vistara Studio, I turn a page analysis into recommendations and presentation slides.</p>
+              <ul><li>OpenAI API</li><li>Prompt design</li><li>AI integration</li></ul>
+            </div>
+          </details>
+          <details name="toolkit">
+            <summary><b>Data & cloud</b><span>4 tools</span></summary>
+            <div class="tool-card">
+              <div>Data & cloud<span>05 / 07</span></div>
+              <p>I model related records and manage sign-in and file storage for web applications.</p>
+              <ul><li>PostgreSQL</li><li>Supabase</li><li>Supabase Auth</li><li>Cloud storage</li></ul>
+            </div>
+          </details>
+          <details name="toolkit">
+            <summary><b>Languages</b><span>4 tools</span></summary>
+            <div class="tool-card">
+              <div>Languages<span>06 / 07</span></div>
+              <p>I use these languages to practice algorithms and data structures.</p>
+              <ul><li>Python</li><li>Java</li><li>C</li><li>C++</li></ul>
+            </div>
+          </details>
+          <details name="toolkit">
+            <summary><b>Deployment</b><span>4 tools</span></summary>
+            <div class="tool-card">
+              <div>Deployment<span>07 / 07</span></div>
+              <p>I track changes with Git and publish web projects from GitHub to Vercel.</p>
+              <ul><li>Git</li><li>GitHub</li><li>Vercel</li><li>Cloudflare Workers</li></ul>
+            </div>
+          </details>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="frame">
+        <h2 class="chapter" id="about-title" data-reveal>How I work</h2>
+        <p class="statement">I’m Smit Patil, a <em>frontend developer</em> based in Vadodara, India. I start with the <em>decision</em> a person needs to make, then design the interface and build the APIs that bring the right information into view.</p>
+        <div class="about-note" data-reveal>
+          <p>In WellNest, patients choose who can access each health record. In Vistara Studio, teams can trace AI recommendations back to the page they’re reviewing. In AYAN, drivers can compare compatible chargers and estimated costs along their route.</p>
+        </div>
+        <dl class="numbers">
+          <div><dt>Selected projects</dt><dd>3</dd></div>
+          <div><dt>WellNest portals</dt><dd>7</dd></div>
+          <div><dt>Lab experiments</dt><dd>4</dd></div>
+          <div><dt>Skills and tools</dt><dd>31</dd></div>
+        </dl>
       </div>
     </section>
 
     <section id="contact" class="contact section" aria-labelledby="contact-title">
       <div class="frame">
-        <div class="eyebrow label" data-reveal>05 / Contact</div>
-        <div class="contact-body">
+        <div class="chapter" data-reveal>Get in touch</div>
+        <h2 id="contact-title" aria-label="Let's build something useful.">
+          <svg viewBox="0 0 895 250" aria-hidden="true" data-wave="lines">
+            <text y="99" textLength="494" lengthAdjust="spacingAndGlyphs">LET’S BUILD</text>
+            <text y="211" textLength="548" lengthAdjust="spacingAndGlyphs">SOMETHING</text>
+            <text class="script" x="566" y="217" textLength="299" lengthAdjust="spacingAndGlyphs">useful</text>
+            <circle cx="870" cy="205" r="12" fill="#0cb998"/>
+          </svg>
+        </h2>
+        <div class="contact-body" data-reveal>
           <div class="contact-info">
-            <h2 id="contact-title" data-reveal>Let's <b>build</b><br>some<b>thing</b> <em>sharp<span>.</span></em></h2>
-            <div class="email" data-reveal>
+            <p>Have a web app in mind or an AI feature you want to try? Tell me what you’re working on.</p>
+            <div class="email">
               <a href="mailto:smitpatil1959@gmail.com">smitpatil1959@gmail.com</a>
-              <button type="button" class="copy circle" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
-              <span id="copy-status" role="status"></span>
             </div>
-            <a href="tel:+918460351503" class="phone">+91 84603 51503</a>
-            <div class="socials">
-              <a class="circle social" href="https://github.com/smitpatil1959-design" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
-              <a class="circle social" href="https://www.linkedin.com/in/smitpatil2008/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <div class="mail-actions">
+              <a class="pill write" href="mailto:smitpatil1959@gmail.com">Write to me <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+              <button type="button" class="copy pill" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg> Copy email</button>
             </div>
+            <span id="copy-status" role="status"></span>
           </div>
-          <form id="contact-form" action="mailto:smitpatil1959@gmail.com" method="post" enctype="text/plain" data-reveal>
+          <div class="channels">
+            <a href="https://www.linkedin.com/in/smitpatil2008/" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://github.com/smitpatil1959-design" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="tel:+918460351503">+91 84603 51503 <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <dialog class="composer" aria-label="Write to Smit">
+          <form method="dialog"><button class="circle close" aria-label="Close email form"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+          <form id="contact-form" action="mailto:smitpatil1959@gmail.com" method="post" enctype="text/plain">
             <label>Your name<input name="name" placeholder="Full name" autocomplete="name" maxlength="90" required></label>
             <label>Email address<input name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="180" required></label>
             <label>Project details<textarea name="message" placeholder="What would you like to build?" rows="3" maxlength="1200" required></textarea></label>
             <button type="submit" class="pill primary">Create email <svg class="icon" aria-hidden="true"><use href="#out"/></svg></button>
             <p role="status">Opens a draft in your email app for you to review and send.</p>
           </form>
-        </div>
+        </dialog>
       </div>
     </section>
   </main>
   <footer>
-    <div class="signature" aria-hidden="true"><b>SM</b>IT PATIL</div>
     <div class="frame footer-inner">
         <button class="sound" type="button" aria-label="Interface sounds" aria-pressed="false" title="Turn on interface sounds" hidden>
           <span></span><span></span><span></span><span></span><span></span>
         </button>
-      <span>© 2026 Smit Patil</span>
-      <span class="place">Vadodara, Gujarat, India <time id="local-time"></time></span>
+      <span>© 2026 Smit Patil. Built in Vadodara.</span>
+      <span class="place">Vadodara <time id="local-time"></time></span>
       <a href="#hero">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
+    <svg class="signature" viewBox="0 0 245 94" aria-hidden="true" data-wave="signature">
+      <text y="105" textLength="245" lengthAdjust="spacingAndGlyphs">SMIT</text>
+    </svg>
   </footer>
   <dialog aria-labelledby="detail-title">
     <form method="dialog"><button class="circle close" aria-label="Close project details"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
